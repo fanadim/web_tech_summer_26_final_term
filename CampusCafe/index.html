@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h2>Campus Café</h2>
+        </header>
+        
+        <form id="orderForm">
+            <fieldset>
+                <legend>CUSTOMER INFORMATION</legend>
+                
+                <div class="inputs">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter Full Name">
+                    <span class="error" id="nameError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter Email">
+                    <span class="error" id="emailError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="Enter Phone Number">
+                    <span class="error" id="phoneError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" placeholder="Enter Student ID">
+                    <span class="error" id="studentIdError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label>Gender</label>
+                    <div class="radio">
+                        <label class="radio-label"><input type="radio" name="gender" value="Male"> Male</label>
+                        <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+                    </div>
+                    <span class="error" id="genderError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">Choose Department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="BBA">BBA</option>
+                        <option value="English">English</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error" id="deptError"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>FOOD SELECTION</legend>
+                
+                <div class="items">
+                    <label class="foods"><input type="checkbox" name="food" value="5" data-name="Burger"> Burger <span class="price">$5</span></label>
+                    <label class="foods"><input type="checkbox" name="food" value="8" data-name="Pizza"> Pizza <span class="price">$8</span></label>
+                    <label class="foods"><input type="checkbox" name="food" value="4" data-name="Sandwich"> Sandwich <span class="price">$4</span></label>
+                    <label class="foods"><input type="checkbox" name="food" value="3" data-name="French Fries"> French Fries <span class="price">$3</span></label>
+                    <label class="foods"><input type="checkbox" name="food" value="2" data-name="Coffee"> Coffee <span class="price">$2</span></label>
+                    <label class="foods"><input type="checkbox" name="food" value="2" data-name="Cold Drink"> Cold Drink <span class="price">$2</span></label>
+                </div>
+                <span class="error" id="foodError"></span>
+
+                <div class="inputs" style="margin-top: 15px;">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" value="1" min="1">
+                    <span class="error" id="quantityError"></span>
+                </div>
+
+                <div class="inputs">
+                    <label for="instructions">Special Instructions</label>
+                    <textarea id="instructions" rows="3"></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" id="submitBtn">Place Order</button>
+        </form>
+
+        <div id="confirmation" class="confirmation-card" style="display: none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
